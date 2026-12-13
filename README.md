@@ -1,5 +1,13 @@
 # CareerGenie – AI-Powered Resume Analyzer & Job Recommendation System
 
+## 🚀 Live Demo
+
+Experience CareerGenie here:
+
+🔗 **[Launch CareerGenie – Live Streamlit App](https://ai-powered-resume-analyzer-career-guidance-system-zjnrcj6wcpfo.streamlit.app/)**
+
+Try uploading your resume and explore AI-powered resume analysis, skill gap identification, job recommendations, and interview preparation.
+
 ## Overview
 
 CareerGenie is a Generative AI-based application that helps job seekers analyze their resumes, identify skill gaps, explore suitable job roles, and prepare for interviews.
@@ -56,13 +64,13 @@ CareerGenie/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/CareerGenie-GenAI-Resume-Analyzer-and-Job-Recommendation-System.git
+git clone https://github.com/nidigallusandeep-arch/AI-Powered-Resume-Analyzer-Career-Guidance-System.git
 ```
 
 ### 2. Navigate to the project folder
 
 ```bash
-cd CareerGenie-GenAI-Resume-Analyzer-and-Job-Recommendation-System
+cd AI-Powered-Resume-Analyzer-Career-Guidance-System
 ```
 
 ### 3. Install dependencies
@@ -85,11 +93,7 @@ Keep your API key private.
 streamlit run app.py
 ```
 
-The application will open in your browser.
-
 ## Requirements
-
-Add these packages to `requirements.txt`:
 
 ```text
 streamlit
@@ -122,7 +126,7 @@ The main objective of CareerGenie is to help job seekers improve their resumes, 
 
 **Sandeep**
 
-GitHub: https://github.com/YOUR-USERNAME
+GitHub: https://github.com/nidigallusandeep-arch
 
 ---
 
